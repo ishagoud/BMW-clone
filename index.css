@@ -1,0 +1,510 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    bmwTypeNextWeb,
+    Arial Fallback,
+    Arial,
+    sans-serif;
+}
+#container {
+  height: 550px;
+  width: 100%;
+  background: url(https://bmw.scene7.com/is/image/BMW/index-banner-v4:16to7?fmt=webp&wid=1504&hei=658);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 0px 48px;
+  position: relative;
+}
+
+nav {
+  height: 84px;
+  width: 90%;
+  margin: auto;
+  /* background-color: pink; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.9);
+}
+#logo {
+  width: 200px;
+  /* background-color: black; */
+  flex-basis: 8%;
+  display: flex;
+  align-items: center;
+  padding: 0px 5px;
+}
+
+#logo img {
+  height: 52px;
+  width: 52px;
+}
+#nav_options {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-basis: 44%;
+  font-size: 17px;
+}
+#nav_options a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 32px 0;
+  /* border-bottom: 3px; */
+  position: relative;
+  /* line-height: 10px; */
+}
+/* #nav_options a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 29px;
+    width: 0;
+    height: 3px;
+    background: #1c69d4;
+    
+} */
+#nav_options a:hover {
+  /* width: 100%; */
+  border-bottom: 5px solid blue;
+}
+
+#symbols {
+  flex-basis: 48%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+}
+
+.material-symbols-outlined {
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+#text {
+  height: 260px;
+  width: 480px;
+  /* background-color: black; */
+  color: white;
+  float: left;
+  display: block;
+  position: absolute;
+  top: 90px;
+  left: 10%;
+}
+#text p {
+  font-size: 14px;
+  letter-spacing: 6px;
+  font-weight: 300;
+  margin-bottom: 8px;
+  padding-top: 20px;
+  font-family:
+    Arial Fallback,
+    Arial,
+    sans-serif;
+}
+#text h1 {
+  font-size: 139px;
+  font-weight: 150;
+  line-height: 1;
+  font-family:
+    bmwTypeNextWeb,
+    Arial Fallback,
+    Arial,
+    sans-serif;
+}
+#text h4 {
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: 100;
+  margin-bottom: 8px;
+  font-family:
+    Arial Fallback,
+    Arial,
+    sans-serif;
+}
+#btn {
+  height: 52px;
+  width: 172px;
+  background-color: #1c69d4;
+  color: #fff;
+  padding: 4px;
+  font-size: 14px;
+  border: none;
+  font-weight: 100;
+  margin-top: 10px;
+  cursor: pointer;
+}
+#container2 {
+  height: 320px;
+  width: 100%;
+  color: #262626;
+  padding-top: 50px;
+  /* padding:  120px; */
+  text-align: center;
+}
+#container2 h4 {
+  font-size: 29px;
+  font-weight: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cards {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+}
+
+.card {
+  width: 260px;
+  text-align: center;
+}
+
+.card-icon {
+  font-size: 64px;
+  color: #262626;
+  font-weight: 300;
+}
+
+.card .title {
+  margin: 24px 0;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.outline-btn {
+  padding: 14px 28px;
+  background: transparent;
+  border: 1px solid #262626;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.outline-btn:hover {
+  border-color: black;
+  border: 2px solid;
+  color: black;
+}
+
+.video-section {
+  position: relative;
+  height: 550px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.video-section iframe {
+  width: 100vw;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  height: 120%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.25); /* BMW dark overlay */
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 100px;
+}
+
+.video-overlay .small-text {
+  letter-spacing: 6px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.video-overlay h2 {
+  font-size: 150px;
+  font-weight: 100;
+  margin: 10px 0;
+}
+
+.video-overlay .desc {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.video-overlay button {
+  width: 160px;
+  height: 48px;
+  background-color: #1c69d4;
+  color: white;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.container3 {
+  height: 430px;
+  width: 100%;
+  margin: 48px 0px;
+}
+.car2 {
+  background-image: url(https://bmw.scene7.com/is/image/BMW/GKL_Web_Banner_3000_3000_new:3to1?fmt=webp&wid=1504&hei=501);
+  background-size: cover;
+}
+.car2sec {
+  height: 132px;
+  width: 582px;
+  padding-top: 235px;
+  padding-left: 50px;
+}
+.car2 h4 {
+  font-size: 25px;
+  color: #ffff;
+  font-weight: 10;
+}
+.car2 h6 {
+  font-size: 14px;
+  color: #fff;
+  padding: 5px;
+  letter-spacing: 5px;
+  font-weight: 8;
+}
+.btn3 {
+  height: 52px;
+  width: 365px;
+  padding: 4px;
+  color: #f2f2f2;
+  background: transparent;
+  border: 2px solid white;
+  margin-top: 24px;
+  font-size: 14px;
+}
+.car3 {
+  background-image: url(https://bmw.scene7.com/is/image/BMW/3000x3000_1-1:3to1?fmt=webp&wid=1504&hei=501);
+  background-size: cover;
+}
+.car3sec {
+  height: 340px;
+  width: 970px;
+  padding-top: 80px;
+  padding-left: 50px;
+}
+.car3sec h4 {
+  font-size: 26px;
+  color: #fff;
+  font-weight: 8;
+}
+.car3sec h6 {
+  font-size: 126px;
+  color: #fff;
+  line-height: 134px;
+  font-weight: 8;
+}
+.car3sec p {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 10;
+  padding: 10px;
+}
+.container4 {
+  width: 100%;
+  display: flex;
+  align-items: center; /* vertical center like BMW */
+  justify-content: center;
+  gap: 50px;
+  padding: 80px 120px;
+  background-color: #fff;
+}
+
+.car4 img {
+  width: 640px;
+  height: 460px;
+  object-fit: cover;
+  margin-left: -70px;
+}
+
+.special {
+  max-width: 420px;
+}
+
+.special h2 {
+  font-size: 28px;
+  font-weight: 10;
+  margin-bottom: 16px;
+}
+
+.special p {
+  font-size: 16px;
+  font-weight: 100;
+  line-height: 1.6;
+  margin-bottom: 6px;
+  color: #262626;
+}
+
+.special b {
+  font-size: 15px;
+  font-weight: 100;
+  cursor: pointer;
+}
+
+.top-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+  background: #f2f2f2;
+  border-bottom: 1px solid #ddd;
+}
+
+.top-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-left img {
+  width: 58px;
+  height: 58px;
+}
+
+.top-left p {
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.top-right {
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* Footer section */
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 120px;
+  background: #f2f2f2;
+}
+
+.footer-column {
+  width: 30%;
+}
+
+.footer-column h4 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.footer-column ul {
+  list-style: none;
+  margin-bottom: 35px;
+}
+
+.footer-column ul li {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #4d4d4d;
+  cursor: pointer;
+}
+
+.footer-column ul li:hover {
+  color: black;
+}
+
+.footer-extra {
+  background: #f2f2f2;
+  padding: 30px 120px 0 120px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 25px;
+  font-size: 20px;
+  color: #4d4d4d;
+  margin-bottom: 30px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-top: 1px solid #ddd;
+  font-size: 16px;
+  color: #4d4d4d;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #4d4d4d;
+}
+
+.footer-links a:hover {
+  color: black;
+}
+
+.call-btn {
+  position: fixed;
+  right: 60px;
+  bottom: 140px;
+  height: 50px;
+  width: 50px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  z-index: 1000;
+  /* transition: 0.3s; */
+}
+
+.call-btn i {
+  font-size: 22px;
+  color: #150c0c;
+}
+
+.call-btn:hover {
+  transform: scale(1.1);
+}
+
+.fa-facebook-f {
+  color: blue;
+}
+.fa-instagram {
+  color: rgb(164, 33, 70);
+}
+.fa-youtube {
+  color: red;
+}
+.fa-linkedin-in {
+  color: rgb(45, 45, 212);
+}
+.fa-x-twitter {
+  color: black;
+}
